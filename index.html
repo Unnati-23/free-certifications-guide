@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>27 Free Certifications. One Unfair Resume. | @aiwithunnati</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#F7F1E8;
+    --cream-deep:#EFE6D8;
+    --paper:#FDFAF4;
+    --red:#D62828;
+    --red-deep:#A31B1B;
+    --ink:#161311;
+    --muted:#6E645A;
+    --line:rgba(22,19,17,.13);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'DM Sans',system-ui,sans-serif;
+    font-size:17px;
+    line-height:1.62;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:960px;margin:0 auto;padding:0 22px}
+  .display{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.012em;line-height:.95}
+  .mono{font-family:'DM Mono',monospace}
+  a{color:inherit}
+
+  /* NAV */
+  nav{
+    background:var(--cream);border-bottom:1px solid var(--line);
+    padding:18px 22px;text-align:center;position:sticky;top:0;z-index:60;
+  }
+  nav .brand{
+    font-family:'Anton',sans-serif;text-transform:uppercase;
+    font-size:clamp(19px,4.2vw,25px);color:var(--red);letter-spacing:.05em;
+  }
+
+  /* HERO */
+  .hero{background:var(--red);color:var(--cream);padding:52px 0 0;position:relative;overflow:hidden}
+  .eyebrow{
+    display:inline-block;border:1.5px solid rgba(247,241,232,.55);
+    border-radius:100px;padding:5px 14px;font-size:11.5px;letter-spacing:.16em;
+    text-transform:uppercase;font-weight:500;margin-bottom:22px;
+  }
+  .hero h1{font-size:clamp(40px,10.5vw,86px);margin-bottom:18px}
+  .hero h1 em{font-style:normal;display:block;color:#F7C4C0}
+  .hero p{font-size:clamp(16px,3.4vw,19px);max-width:620px;opacity:.94}
+
+  /* COUNTER STRIP — signature element */
+  .strip{
+    display:grid;grid-template-columns:repeat(4,1fr);
+    margin-top:44px;border-top:1px solid rgba(247,241,232,.3);
+  }
+  .strip div{
+    padding:18px 12px 22px;border-right:1px solid rgba(247,241,232,.22);
+  }
+  .strip div:last-child{border-right:none}
+  .strip .n{font-family:'Anton',sans-serif;font-size:clamp(26px,6vw,40px);line-height:1}
+  .strip .l{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;opacity:.8;margin-top:5px}
+
+  /* SECTIONS */
+  section{padding:56px 0 8px}
+  .lede{
+    background:var(--paper);border:1px solid var(--line);
+    border-left:6px solid var(--red);padding:26px 24px;margin-top:6px;
+  }
+  .lede h2{font-size:clamp(23px,5.6vw,34px);margin-bottom:12px}
+  .lede p + p{margin-top:12px}
+  .lede strong{color:var(--red-deep)}
+
+  .sec-head{margin-bottom:6px}
+  .sec-kicker{
+    font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--red);margin-bottom:9px;
+  }
+  .sec-head h2{font-size:clamp(26px,6.4vw,42px)}
+  .sec-head .sub{color:var(--muted);margin-top:10px;max-width:640px;font-size:16px}
+  .rule{height:3px;background:var(--ink);margin:18px 0 26px}
+
+  /* CARDS */
+  .cards{display:grid;gap:14px}
+  .card{
+    background:var(--paper);border:1px solid var(--line);
+    padding:22px 22px 20px;position:relative;
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .card:hover{transform:translateY(-2px);box-shadow:5px 6px 0 rgba(22,19,17,.1)}
+  .card h3{font-size:clamp(19px,4.6vw,25px);margin-bottom:4px;padding-right:8px}
+  .card .prov{
+    font-family:'DM Mono',monospace;font-size:12.5px;color:var(--red);
+    letter-spacing:.04em;text-transform:uppercase;margin-bottom:11px;
+  }
+  .card p{font-size:16px;color:#332C27}
+  .meta{
+    display:flex;flex-wrap:wrap;gap:7px;margin-top:14px;align-items:center;
+  }
+  .tag{
+    font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.06em;
+    text-transform:uppercase;padding:4px 9px;border:1px solid var(--line);
+    background:var(--cream-deep);color:var(--muted);
+  }
+  .tag.free{background:var(--red);color:var(--cream);border-color:var(--red)}
+  .tag.paid{background:transparent;color:var(--red-deep);border-color:var(--red-deep)}
+  .go{
+    margin-left:auto;font-family:'DM Mono',monospace;font-size:12px;
+    text-transform:uppercase;letter-spacing:.08em;color:var(--ink);
+    text-decoration:none;border-bottom:2px solid var(--red);padding-bottom:1px;
+  }
+  .go:hover{color:var(--red)}
+
+  /* FEATURED — numbered because order matters here */
+  .featured .card{border:2px solid var(--ink);padding-top:24px}
+  .featured .num{
+    font-family:'Anton',sans-serif;font-size:13px;letter-spacing:.1em;
+    background:var(--ink);color:var(--cream);display:inline-block;
+    padding:3px 9px;margin-bottom:11px;
+  }
+
+  /* RESUME BLOCK */
+  .resume{
+    background:var(--ink);color:var(--cream);padding:30px 24px;margin-top:26px;
+  }
+  .resume h2{font-size:clamp(24px,5.8vw,36px);margin-bottom:16px}
+  .resume p{opacity:.86;font-size:16px}
+  .resume p + p{margin-top:11px}
+  .sample{
+    background:rgba(247,241,232,.07);border:1px dashed rgba(247,241,232,.35);
+    padding:18px;margin:20px 0;font-family:'DM Mono',monospace;font-size:13px;line-height:1.9;
+  }
+  .sample b{color:#F7C4C0;font-weight:500;letter-spacing:.1em;text-transform:uppercase;font-size:11.5px}
+
+  /* CTA */
+  .cta{background:var(--red);color:var(--cream);text-align:center;padding:48px 22px;margin-top:56px}
+  .cta h2{font-size:clamp(26px,6.4vw,42px);margin-bottom:12px}
+  .cta p{max-width:520px;margin:0 auto;opacity:.94}
+
+  /* FOOTER */
+  footer{background:var(--ink);color:var(--cream);padding:36px 22px;text-align:center}
+  footer .name{font-family:'Anton',sans-serif;text-transform:uppercase;font-size:22px;letter-spacing:.03em}
+  footer .role{font-size:14px;opacity:.72;margin-top:7px;line-height:1.6}
+  footer .handle{color:#F7C4C0;font-family:'DM Mono',monospace;font-size:13.5px;margin-top:12px;display:block;text-decoration:none}
+  footer .copy{
+    font-size:13px;opacity:.85;margin-top:22px;padding-top:18px;
+    font-family:'DM Mono',monospace;letter-spacing:.02em;
+    border-top:1px solid rgba(247,241,232,.22);
+  }
+  footer .rights{font-size:11.5px;opacity:.55;margin-top:7px;font-family:'DM Mono',monospace}
+
+  @media (min-width:720px){
+    .cards{grid-template-columns:1fr 1fr}
+    .featured .cards{grid-template-columns:1fr 1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+</head>
+<body>
+
+<nav><div class="brand">AI with Unnati</div></nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Free Resource Guide · 2026</span>
+    <h1 class="display">27 free certifications.<em>One unfair resume.</em></h1>
+    <p>The 4 from the video plus 23 more — zero tuition, every link checked by hand, organised by major so you know which ones belong on <em style="font-style:normal;border-bottom:2px solid rgba(247,241,232,.6)">your</em> resume.</p>
+    <div class="strip">
+      <div><div class="n">27</div><div class="l">Certifications</div></div>
+      <div><div class="n">₹0</div><div class="l">Tuition</div></div>
+      <div><div class="n">5</div><div class="l">Categories</div></div>
+      <div><div class="n">8s</div><div class="l">Recruiter scan</div></div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="lede">
+      <h2 class="display">Certifications are the cheapest resume upgrade left</h2>
+      <p>Every one of these is free to train, most take an afternoon or less, and together they cover the exact skills employers are screening resumes for right now — AI, marketing, data, and security.</p>
+      <p>A cert alone doesn't get you hired. But when a recruiter spends eight seconds on your resume, a stack of recognisable names — Google, HubSpot, Anthropic, IBM, Cisco — is the difference between the "maybe" pile and the trash.</p>
+      <p><strong>How to use this guide:</strong> don't do all 27. Start with the featured four, then add 3–5 from the category that matches your major. A focused stack beats a random pile.</p>
+    </div>
+  </div>
+</section>
+
+<section class="featured">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Section 01 — Start here</div>
+      <h2 class="display">The featured four</h2>
+      <p class="sub">These four are numbered because the order actually matters. Do them top to bottom.</p>
+    </div>
+    <div class="rule"></div>
+    <div class="cards">
+
+      <div class="card">
+        <span class="num">01</span>
+        <h3 class="display">Google AI Essentials</h3>
+        <div class="prov">Google · Coursera</div>
+        <p>The number one skill employers screen for, with Google's name on the certificate. Short enough to finish inside the 7-day free trial — set a reminder to cancel after.</p>
+        <div class="meta"><span class="tag free">Free trial</span><span class="tag">~10 hrs</span>
+          <a class="go" href="https://www.coursera.org/specializations/ai-essentials-google" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+      <div class="card">
+        <span class="num">02</span>
+        <h3 class="display">Content Marketing Certification</h3>
+        <div class="prov">HubSpot Academy</div>
+        <p>Recognised by nearly every employer with a marketing team. Free, and it proves you can drive results with content — not just post and pray.</p>
+        <div class="meta"><span class="tag free">Free</span><span class="tag">Certificate</span>
+          <a class="go" href="https://academy.hubspot.com/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+      <div class="card">
+        <span class="num">03</span>
+        <h3 class="display">SEO Crash Course with Brian Dean</h3>
+        <div class="prov">Semrush Academy</div>
+        <p>Taught by one of the most respected names in SEO. Under an hour, and the certificate drops straight onto your LinkedIn.</p>
+        <div class="meta"><span class="tag free">Free</span><span class="tag">&lt; 1 hr</span>
+          <a class="go" href="https://www.semrush.com/academy/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+      <div class="card">
+        <span class="num">04</span>
+        <h3 class="display">Claude Certified Architect</h3>
+        <div class="prov">Anthropic</div>
+        <p>The niche one nobody's talking about yet. Companies like Deloitte are investing thousands per employee in exactly this skill set — and the entire prep path (13 courses on Anthropic Academy) is free right now. The proctored exam has a fee unless you catch a waiver window.</p>
+        <div class="meta"><span class="tag free">Prep free</span><span class="tag paid">Exam fee</span>
+          <a class="go" href="https://anthropic.skilljar.com/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Section 02 — Marketing &amp; growth</div>
+      <h2 class="display">Six certs that scream "I can drive revenue"</h2>
+    </div>
+    <div class="rule"></div>
+    <div class="cards">
+
+      <div class="card">
+        <h3 class="display">Inbound Marketing Certification</h3>
+        <div class="prov">HubSpot Academy</div>
+        <p>The classic. One of the most widely recognised credentials in digital marketing — attracting customers with value instead of interrupting them with ads.</p>
+        <div class="meta"><span class="tag free">Free</span>
+          <a class="go" href="https://academy.hubspot.com/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+      <div class="card">
+        <h3 class="display">AEO Fundamentals Certification</h3>
+        <div class="prov">HubSpot Academy</div>
+        <p>HubSpot just replaced its classic SEO cert with this — search optimisation for the AI-answer era. Being early to the rename is exactly the kind of edge this guide is about.</p>
+        <div class="meta"><span class="tag free">Free</span><span class="tag">New</span>
+          <a class="go" href="https://academy.hubspot.com/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+      <div class="card">
+        <h3 class="display">Beginner SEO with Semrush</h3>
+        <div class="prov">Semrush Academy</div>
+        <p>Short and expert-led (recently renamed from "SEO Essentials") — real keyword research, competitor analysis, and the full Semrush toolkit.</p>
+        <div class="meta"><span class="tag free">Free</span>
+          <a class="go" href="https://www.semrush.com/academy/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+      <div class="card">
+        <h3 class="display">Fundamentals of Digital Marketing</h3>
+        <div class="prov">Google Skillshop</div>
+        <p>The famous Digital Garage course in its new home — 17 modules, free certificate. The meatiest marketing credential here.</p>
+        <div class="meta"><span class="tag free">Free</span><span class="tag">~40 hrs</span>
+          <a class="go" href="https://skillshop.exceedlms.com/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+      <div class="card">
+        <h3 class="display">Certified Digital Marketing Associate</h3>
+        <div class="prov">Meta Blueprint</div>
+        <p>The industry credential for Facebook and Instagram ads. Training is free; the proctored exam runs about $99 — the one to invest in after the free stack.</p>
+        <div class="meta"><span class="tag free">Training free</span><span class="tag paid">~$99 exam</span>
+          <a class="go" href="https://www.facebook.com/business/learn" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+      <div class="card">
+        <h3 class="display">Social Media Marketing Certificate</h3>
+        <div class="prov">Hootsuite Academy</div>
+        <p>Professional social campaign planning and analytics. Coursework free; the certificate exam is a paid tier. Niche — which is why agencies notice it.</p>
+        <div class="meta"><span class="tag free">Coursework free</span><span class="tag paid">Paid cert</span>
+          <a class="go" href="https://academy.hootsuite.com/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Section 03 — AI you can actually use</div>
+      <h2 class="display">Prove you build, not just talk</h2>
+    </div>
+    <div class="rule"></div>
+    <div class="cards">
+
+      <div class="card">
+        <h3 class="display">Claude 101</h3>
+        <div class="prov">Anthropic Academy</div>
+        <p>The official free course from the team that built Claude — core features, prompting, responsible use. The warm-up for Claude Certified Architect.</p>
+        <div class="meta"><span class="tag free">Free</span><span class="tag">1–2 hrs</span>
+          <a class="go" href="https://anthropic.skilljar.com/claude-101" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+      <div class="card">
+        <h3 class="display">Build with Claude</h3>
+        <div class="prov">Anthropic Academy</div>
+        <p>The step past prompting: real workflows, files and projects, AI systems that do actual work. Turns "I use AI" into "I build with AI."</p>
+        <div class="meta"><span class="tag free">Free</span>
+          <a class="go" href="https://anthropic.skilljar.com/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+      <div class="card">
+        <h3 class="display">AI for Customer Service</h3>
+        <div class="prov">Salesforce Trailhead</div>
+        <p>A free gamified badge on Salesforce's Einstein AI — the corporate stack half the Fortune 500 runs on. The fastest real credential in this guide.</p>
+        <div class="meta"><span class="tag free">Free</span><span class="tag">~15 min</span>
+          <a class="go" href="https://trailhead.salesforce.com/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+      <div class="card">
+        <h3 class="display">Build Your First Chatbot with watsonx</h3>
+        <div class="prov">IBM SkillsBuild</div>
+        <p>A hands-on build, not a lecture series — you walk away having made a working chatbot, which makes a perfect interview story.</p>
+        <div class="meta"><span class="tag free">Free</span><span class="tag">~60 min</span>
+          <a class="go" href="https://skillsbuild.org/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Section 04 — Big-name AI foundations</div>
+      <h2 class="display">Fast credentials, famous names</h2>
+    </div>
+    <div class="rule"></div>
+    <div class="cards">
+
+      <div class="card">
+        <h3 class="display">Career Essentials in Generative AI</h3>
+        <div class="prov">Microsoft + LinkedIn</div>
+        <p>About four hours, free, and the badge displays directly on your LinkedIn profile. The single best first AI cert for any major.</p>
+        <div class="meta"><span class="tag free">Free</span><span class="tag">~4 hrs</span>
+          <a class="go" href="https://www.linkedin.com/learning/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+      <div class="card">
+        <h3 class="display">Artificial Intelligence Fundamentals</h3>
+        <div class="prov">IBM SkillsBuild</div>
+        <p>A meaty free badge — machine learning, deep learning, NLP, and ethics, with IBM's name and a Credly badge behind it.</p>
+        <div class="meta"><span class="tag free">Free</span><span class="tag">Credly badge</span>
+          <a class="go" href="https://skillsbuild.org/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+      <div class="card">
+        <h3 class="display">Generative AI in Action</h3>
+        <div class="prov">IBM SkillsBuild</div>
+        <p>The intermediate follow-up: prompt engineering, real applications, and where generative AI is headed at work.</p>
+        <div class="meta"><span class="tag free">Free</span>
+          <a class="go" href="https://skillsbuild.org/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+      <div class="card">
+        <h3 class="display">Introduction to Generative AI</h3>
+        <div class="prov">Google Cloud Skills Boost</div>
+        <p>Google's fast, free explainer — an easy badge with maximum name recognition.</p>
+        <div class="meta"><span class="tag free">Free</span><span class="tag">~45 min</span>
+          <a class="go" href="https://www.cloudskillsboost.google/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+      <div class="card">
+        <h3 class="display">Introduction to Large Language Models</h3>
+        <div class="prov">Google Cloud Skills Boost</div>
+        <p>One hour on how the tech behind ChatGPT, Gemini, and Claude actually works.</p>
+        <div class="meta"><span class="tag free">Free</span><span class="tag">~1 hr</span>
+          <a class="go" href="https://www.cloudskillsboost.google/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+      <div class="card">
+        <h3 class="display">AI for Beginners</h3>
+        <div class="prov">HP LIFE</div>
+        <p>Fast, free, and friendly — generative AI and workplace impact, with a certificate at the end.</p>
+        <div class="meta"><span class="tag free">Free</span>
+          <a class="go" href="https://www.life-global.org/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+      <div class="card">
+        <h3 class="display">AI for Business Professionals</h3>
+        <div class="prov">HP LIFE</div>
+        <p>Under an hour, connecting AI directly to productivity and decision-making — the business-side framing most courses skip.</p>
+        <div class="meta"><span class="tag free">Free</span><span class="tag">&lt; 1 hr</span>
+          <a class="go" href="https://www.life-global.org/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Section 05 — Level up</div>
+      <h2 class="display">Six certs that make the technical shortlist</h2>
+    </div>
+    <div class="rule"></div>
+    <div class="cards">
+
+      <div class="card">
+        <h3 class="display">Build Real World AI Apps with Gemini &amp; Imagen</h3>
+        <div class="prov">Google Cloud Skills Boost</div>
+        <p>Hands-on building with Google's flagship models — proof of real Google AI stack experience.</p>
+        <div class="meta"><span class="tag free">Free</span><span class="tag">Hands-on</span>
+          <a class="go" href="https://www.cloudskillsboost.google/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+      <div class="card">
+        <h3 class="display">OCI AI Foundations Associate</h3>
+        <div class="prov">Oracle University</div>
+        <p>The closest thing here to a formal industry certification — free training and a free exam once you finish the learning path.</p>
+        <div class="meta"><span class="tag free">Free exam</span><span class="tag">Industry cert</span>
+          <a class="go" href="https://education.oracle.com/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+      <div class="card">
+        <h3 class="display">Machine Learning Foundations</h3>
+        <div class="prov">AWS Educate</div>
+        <p>A free Credly badge from Amazon that goes past "AI tools" into actual ML fundamentals. Find it in the AWS Educate catalog after free signup.</p>
+        <div class="meta"><span class="tag free">Free</span><span class="tag">Credly badge</span>
+          <a class="go" href="https://aws.amazon.com/education/awseducate/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+      <div class="card">
+        <h3 class="display">Introduction to Cybersecurity</h3>
+        <div class="prov">Cisco Networking Academy</div>
+        <p>A respected free credential covering threats, defenses, and security careers. Security makes every resume stronger.</p>
+        <div class="meta"><span class="tag free">Free</span><span class="tag">~6 hrs</span>
+          <a class="go" href="https://www.netacad.com/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+      <div class="card">
+        <h3 class="display">Elements of AI</h3>
+        <div class="prov">University of Helsinki</div>
+        <p>The famous university-backed course — no math, no coding, real academic credibility.</p>
+        <div class="meta"><span class="tag free">Free</span><span class="tag">University-backed</span>
+          <a class="go" href="https://www.elementsofai.com/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+      <div class="card">
+        <h3 class="display">Machine Learning with Python</h3>
+        <div class="prov">freeCodeCamp</div>
+        <p>The most technical cert here: TensorFlow, neural networks, five projects. Unmistakably legit to any engineer.</p>
+        <div class="meta"><span class="tag free">Free</span><span class="tag">~300 hrs</span>
+          <a class="go" href="https://www.freecodecamp.org/learn/machine-learning-with-python/" target="_blank" rel="noopener">Open →</a></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="resume">
+      <h2 class="display">How to list them so they land</h2>
+      <p>Certs go in a dedicated "Certifications" section right under Skills, one line each:</p>
+      <div class="sample">
+        <b>Certifications</b><br>
+        Google AI Essentials — Google (2026)<br>
+        Content Marketing Certification — HubSpot Academy (2026)<br>
+        Claude 101 — Anthropic Academy (2026)<br>
+        Introduction to Cybersecurity — Cisco (2026)
+      </div>
+      <p>Add your top 3–4 to LinkedIn's Licenses &amp; Certifications too — recruiters filter searches by them.</p>
+      <p>And keep it honest: only list what you finished, and drop the oldest as you earn better. Five sharp lines beat fifteen filler ones.</p>
+    </div>
+  </div>
+</section>
+
+<div class="cta">
+  <h2 class="display">Now go stack four of them</h2>
+  <p>Featured four first. Then 3–5 from your category. That's a resume most people in your batch won't have.</p>
+</div>
+
+<footer>
+  <div class="name">Unnati Tripathi</div>
+  <div class="role">AI Educator &amp; Content Creator<br>CEO &amp; Co-Founder, Maester Labs</div>
+  <a class="handle" href="https://instagram.com/aiwithunnati" target="_blank" rel="noopener">@aiwithunnati</a>
+  <div class="copy">© 2026 Unnati Tripathi · @aiwithunnati</div>
+  <div class="rights">All rights reserved. Free to share, not to resell.</div>
+</footer>
+
+</body>
+</html>
